@@ -1,10 +1,12 @@
 Welcome to the Repo-04 wiki!
 
 	
+|SL NO| ROLL NO | NAME | USN | PHONE NUMBER |
+|-----|----------|----------|----------|----------|
+| 1 | 1017 | VEDAANT MATHREJA | 01FE22BCS098 | 9988896660 |
+| 2 | 1023 | CHANDANA G | 01FE22BCS104 |  9535141038 |
+| 3 | 1027 | SWEEKRUTI S NAYAK | 01FE22BCS107 | 9148561398 |
+| 4 | 1063 |SAIKRUTI HAKKI| 01FE22BEV029 | 9019520481|
+| 5 | 1065 | ANANTHKRISHNA DESHPANDE | 01FE22BEV031 | 6360981457 |
 
-
-| Column 1 | Column 2 | Column 3 |
-|----------|----------|----------|
-| Row 1, Column 1 | Row 1, Column 2 | Row 1, Column 3 |
-| Row 2, Column 1 | Row 2, Column 2 | Row 2, Column 3 |
 
