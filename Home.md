@@ -1,5 +1,4 @@
-Welcome to the Repo-04 wiki!
-# 1.0 TEAM INFORMATION 
+Welcome to the Repo-04 wiki! 
 
 ## TEAM INFORMATION
 
