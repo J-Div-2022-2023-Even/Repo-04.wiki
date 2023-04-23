@@ -16,7 +16,7 @@
 | 14 |What should be the battery life of the bot? |3 to 4 hours|  |  | yes |
 | 15 | What material should bot consist off?|aluminum | yes |  | |
 | 16 | Should it detect the obstacles | yes(minimum user intervention |yes| | |
-|17 | What should be the environmental conditions the bot should withstand? |dry | |  |  |
-|18| what should be powering the bot?| dc motor | Row 4, Column 4 |  | | |
-|19| Should there be any lighting system? | yes| Row 5, Column 4 |  | | |
-| 20| Should it be user friendly? | yes(minimum user intervention) |  | | |
+|17 | What should be the environmental conditions the bot should withstand? |dry |yes |  |  |
+|18| what should be powering the bot?| dc motor |  |  yes| | 
+|19| Should there be any lighting system? | |  yes|  |  
+| 20| Should it be user friendly? | yes(minimum user intervention) | yes | | |
