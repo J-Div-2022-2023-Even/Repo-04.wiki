@@ -10,7 +10,7 @@
 |2.|Bot should withstand some weight||
 |3.|Detecting obstacles|
 
-# 4.2 Function from designer's perspective
+# 4.1 Function from designer's perspective
 |SL.NO|FUNCTION|
 |-----|--------|
 |1.|switching on and off||
