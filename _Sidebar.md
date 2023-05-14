@@ -29,7 +29,7 @@
 
 * [4.2 FUNCTION TREE ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.3-FUNCTIONS-CLUSTER)
 
-* [4.3 MORPHOLOGICAL CHART ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/4.3-MORPHOLOGICAL-CHART)
+* [4.3 MORPHOLOGICAL CHART ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.4-MORPHOLOGICAL-CHART)
 
 4.4 GENERATED CONCEPT 
 
@@ -69,6 +69,8 @@ https://user-images.githubusercontent.com/130584361/235940220-6889e2aa-55ee-4629
 
 
 * FUNCTION CLUSTER 
+
+
 
 [FUNCTION CLUSTER ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.7-FUNCTIONS-CLUSTER)
 
