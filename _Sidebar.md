@@ -78,8 +78,8 @@ https://user-images.githubusercontent.com/130584361/235940220-6889e2aa-55ee-4629
 * SUBSYSTEM 
 
 
-[SUBSYSTEM ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.7-FUNCTIONS-CLUSTER#352-subsystem-list)
+[SUBSYSTEM ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.3-FUNCTIONS-CLUSTER#332-subsystem-list)
 
 * INTERACTION 
+[INTERACTIONS ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.3-FUNCTIONS-CLUSTER#333-interactions-detalis)
  
-[INTERACTIONS ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.7-FUNCTIONS-CLUSTER#353-interactions-detalis)
