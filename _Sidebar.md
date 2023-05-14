@@ -1,4 +1,4 @@
-[PUGH CHART ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.5-PUGH-CHART)# WIKI PAGES 
+# WIKI PAGES 
 
 
 * [HOME](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki)
@@ -27,7 +27,7 @@
 
 * [4.1 FUNCTION FROM DESIGNERS PERSPECTIVE](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/4.0-CONCEPT--GENERATION#41-function-from-designers-perspective)
 
-* [4.2 FUNCTION TREE ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/4.2-FUNCTION-TREE)
+* [4.2 FUNCTION TREE ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.3-FUNCTIONS-CLUSTER)
 
 * [4.3 MORPHOLOGICAL CHART ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/4.3-MORPHOLOGICAL-CHART)
 
