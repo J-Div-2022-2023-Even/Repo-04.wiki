@@ -1,4 +1,4 @@
-# WIKI PAGES 
+[PUGH CHART ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.5-PUGH-CHART)# WIKI PAGES 
 
 
 * [HOME](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki)
@@ -65,7 +65,8 @@ https://user-images.githubusercontent.com/130584361/235940220-6889e2aa-55ee-4629
 5.0 CONCEPT EVALUATION AND PRODUCT ARCHITECTURE
 * PUGH CHART
 
-[PUGH CHART ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.8-PUGH-CHART)
+[PUGH CHART ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.5-PUGH-CHART)
+
 
 * FUNCTION CLUSTER 
 
