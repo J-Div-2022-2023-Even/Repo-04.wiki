@@ -1,13 +1,14 @@
-# WIKI PAGES 
+#   WIKI PAGES 
 
 
 * [HOME](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki)
 
-* 0.ED  
+*  0.ED  
+
 [0.ED](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/0.ED)
 
 
-*  1.0 TEAM INFORMATION 
+* 1.0 TEAM INFORMATION 
 
   [TEAM INFORMATION ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/1.0-TEAM-INFORMATION)
 
@@ -16,7 +17,7 @@
 
 [GATHERING PERTINENT  INFORMATION RELATED TO THE PROBLEM](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/2.0--GATHERING-PERTINENT-INFORMATIONRELATED-TO-THE-PROBLEM)
 
-* 3.0 PROBLEM DEFINITION 
+*  3.0 PROBLEM DEFINITION 
 
 [PROBLEM DEFINITION ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.0-PROBLEM-DEFINITION)
 
@@ -31,14 +32,14 @@
 
 * [4.3 MORPHOLOGICAL CHART ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.4-MORPHOLOGICAL-CHART)
 
-4.4 GENERATED CONCEPT 
+* 4.4 GENERATED CONCEPT 
 
-CONCEPT 1
+**CONCEPT 1**
 
 https://user-images.githubusercontent.com/130584361/235937515-405f7201-e7d1-4d86-9f10-175893d52dee.jpg
 
 
-CONCEPT 2
+**CONCEPT 2**
 
 https://user-images.githubusercontent.com/130584361/236091353-db732f42-02f5-4bf1-9887-60860a5a65d9.jpg
 
@@ -48,31 +49,31 @@ https://user-images.githubusercontent.com/130584361/236091183-bc0d1de0-8e65-4220
 
 
 
-CONCEPT 3
+**CONCEPT 3**
 
 
 https://user-images.githubusercontent.com/130584361/235939534-51a250b6-f2db-4d4a-8e29-8ada03d2d4cf.jpg
-CONCEPT 4
+
+**CONCEPT 4**
 
 https://user-images.githubusercontent.com/130584361/235939957-f9b1902b-4c82-42cf-a783-87520780820e.jpg
 
 
-CONCEPT 5
+**CONCEPT 5**
 
 https://user-images.githubusercontent.com/130584361/235940220-6889e2aa-55ee-4629-8072-32a2705fc7ac.jpg
 
 
-5.0 CONCEPT EVALUATION AND PRODUCT ARCHITECTURE
-* PUGH CHART
+* 5.0 CONCEPT EVALUATION AND PRODUCT ARCHITECTURE
+* PUGH CHART*
 
 [PUGH CHART ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.5-PUGH-CHART)
 
 
 * FUNCTION CLUSTER 
 
+[FUNCTIONS CLUSTER ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.3-FUNCTIONS-CLUSTER#331-function-cluster)
 
-
-[FUNCTION CLUSTER ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.7-FUNCTIONS-CLUSTER)
 
 
 * SUBSYSTEM 
@@ -81,5 +82,6 @@ https://user-images.githubusercontent.com/130584361/235940220-6889e2aa-55ee-4629
 [SUBSYSTEM ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.3-FUNCTIONS-CLUSTER#332-subsystem-list)
 
 * INTERACTION 
+
 [INTERACTIONS ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.3-FUNCTIONS-CLUSTER#333-interactions-detalis)
  
