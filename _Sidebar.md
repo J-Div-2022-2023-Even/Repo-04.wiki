@@ -85,3 +85,7 @@ https://user-images.githubusercontent.com/130584361/235940220-6889e2aa-55ee-4629
 
 [INTERACTIONS ](https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/3.3-FUNCTIONS-CLUSTER#333-interactions-detalis)
  
+
+
+* VIRTUAL IMPLEMENTAION 
+https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/5.-VIRTUAL-IMPLEMENTATION
