@@ -87,8 +87,11 @@ https://user-images.githubusercontent.com/130584361/235940220-6889e2aa-55ee-4629
  
 
 
-* VIRTUAL IMPLEMENTAION 
+* ****VIRTUAL IMPLEMENTAION 
 https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/5.-VIRTUAL-IMPLEMENTATION
 
-* EMBODIED ENERGY 
+* ****EMBODIED ENERGY 
 https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/EMBODIED-ENERGY
+
+* ****PHYSICAL IMPLEMENTATION
+https://github.com/J-Div-2022-2023-Even/Repo-04/wiki/5.6-PHYSICAL-IMPLEMENTATION
